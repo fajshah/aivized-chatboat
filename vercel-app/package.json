@@ -1,0 +1,22 @@
+{
+  "name": "aivized-ai-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AIVized AI Assistant — live landing page, embeddable chat widget and booking API for Vercel",
+  "scripts": {
+    "prepare:assets": "node scripts/prepare-assets.mjs",
+    "predev": "npm run prepare:assets",
+    "dev": "next dev",
+    "prebuild": "npm run prepare:assets",
+    "build": "next build",
+    "start": "next start"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "next": "15.5.31",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

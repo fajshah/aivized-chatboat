@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+.next/
+.vercel/
+out/
+
+# Local environment files (keep .env.example files committed)
+.env
+.env.local
+.env.*.local
+vercel-app/.env
+vercel-app/.env.local
+vercel-app/.env.*.local
+
+# Logs and OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

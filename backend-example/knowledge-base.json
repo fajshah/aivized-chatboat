@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "title": "AIVized knowledge base",
+    "version": "1.0.0",
+    "generatedAt": "2026-12-24",
+    "sources": [
+      "https://www.aivized.com/",
+      "https://www.aivized.com/services",
+      "https://www.aivized.com/about",
+      "https://www.aivized.com/contact",
+      "https://www.aivized.com/industries",
+      "https://www.aivized.com/case-studies",
+      "https://www.aivized.com/privacy-policy",
+      "https://www.aivized.com/terms-of-service",
+      "https://www.aivized.com/refund-policy"
+    ],
+    "note": "Compiled from public pages on aivized.com. Update aivized-chatbot.js KB and regenerate this file when services, pricing approach, or policies change."
+  },
+  "brand": {
+    "name": "AIVized",
+    "tagline": "AI Systems, Automation & Digital Growth for UAE Businesses",
+    "description": "AIVized designs, builds, and manages the AI, automation, and digital systems UAE businesses run on.",
+    "about": "AIVized helps UAE businesses design, build, and run the systems they depend on — from custom AI and automation to search visibility, marketing, websites, and desktop software. It combines strategy, delivery, and ongoing support in one accountable team.",
+    "whoWeServe": "Small and medium-sized businesses in the UAE that want to grow without proportionally growing headcount, as well as larger organisations that need custom systems, software, or a more joined-up digital strategy. Typical clients include hospitality groups, professional services firms, e-commerce brands, clinics, gyms, and other service businesses.",
+    "founder": "Zuhaib Ahmed",
+    "founded": 2025,
+    "email": "info@aivized.com",
+    "website": "https://www.aivized.com",
+    "contactUrl": "https://www.aivized.com/contact",
+    "caseStudiesUrl": "https://www.aivized.com/case-studies",
+    "refundUrl": "https://www.aivized.com/refund-policy",
+    "privacyUrl": "https://www.aivized.com/privacy-policy",
+    "serviceArea": "Businesses across the UAE — Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain, and Al Ain — with remote delivery. Calls are scheduled to suit your time zone.",
+    "language": "English",
+    "replyTime": "Email replies usually arrive within one business day.",
+    "callPolicy": "Calls are by appointment, scheduled to suit your time zone."
+  },
+  "services": [
+    {
+      "id": "ai-systems",
+      "num": "01",
+      "name": "AI Systems",
+      "tagline": "Custom AI that works like part of your team",
+      "description": "AIVized designs, builds, and manages bespoke AI systems: customer-facing assistants, internal knowledge bases, lead qualification engines, and decision-support tools trained on your business and connected to the software you already use.",
+      "features": [
+        "Custom AI assistants and chatbots",
+        "Internal knowledge bases and search",
+        "CRM, API, and workflow integrations",
+        "Monitoring, evaluation, and continuous improvement"
+      ],
+      "outcome": "Fewer manual enquiries, faster answers, and a system that learns as your business grows.",
+      "url": "https://www.aivized.com/services/ai-systems",
+      "related": []
+    },
+    {
+      "id": "automations",
+      "num": "02",
+      "name": "Automations",
+      "tagline": "Remove repetitive work from your week",
+      "description": "AIVized maps the manual processes holding a team back, then automates them end to end. From lead follow-up and customer onboarding to invoicing, reminders, reporting, and internal handoffs, the repetitive work runs itself.",
+      "features": [
+        "Workflow audits and process mapping",
+        "Lead capture and follow-up sequences",
+        "CRM, email, calendar, and finance automation",
+        "Approvals, notifications, and reporting flows"
+      ],
+      "outcome": "Hours returned to the team every week, with fewer dropped handoffs and missed follow-ups.",
+      "url": "https://www.aivized.com/services/automations",
+      "related": [
+        {
+          "label": "Business Automation",
+          "url": "https://www.aivized.com/services/business-automation"
+        },
+        {
+          "label": "Social Media Automation",
+          "url": "https://www.aivized.com/services/social-media-automation"
+        }
+      ]
+    },
+    {
+      "id": "seo-geo",
+      "num": "03",
+      "name": "SEO & GEO",
+      "tagline": "Be found on Google and cited by AI search",
+      "description": "AIVized combines technical SEO, content strategy, and Generative Engine Optimisation (GEO) so your business ranks in traditional search results and gets referenced by AI tools such as ChatGPT, Perplexity, and Google AI Overviews.",
+      "features": [
+        "Technical SEO audits and fixes",
+        "Keyword research and content strategy",
+        "GEO for AI search visibility",
+        "Schema markup, sitemaps, and internal linking"
+      ],
+      "outcome": "More qualified organic traffic from both search engines and AI-powered answer engines.",
+      "url": "https://www.aivized.com/services/seo-geo",
+      "related": []
+    },
+    {
+      "id": "digital-marketing",
+      "num": "04",
+      "name": "Digital Marketing",
+      "tagline": "Campaigns that turn attention into revenue",
+      "description": "AIVized plans and runs paid and organic campaigns across Google, Meta, LinkedIn, and email. Every campaign is tied to a clear commercial goal, with tracking and reporting that show what is working.",
+      "features": [
+        "Google, Meta, and LinkedIn advertising",
+        "Email and lifecycle marketing",
+        "Landing pages and conversion tracking",
+        "Monthly reporting and optimisation"
+      ],
+      "outcome": "A predictable pipeline of enquiries, with budget focused on the channels that convert.",
+      "url": "https://www.aivized.com/services/digital-marketing",
+      "related": []
+    },
+    {
+      "id": "web-development",
+      "num": "05",
+      "name": "Web Development",
+      "tagline": "Fast, conversion-focused websites and apps",
+      "description": "AIVized builds modern, responsive websites and web applications that load quickly, rank well, and make it easy for customers to buy, book, or get in touch. From marketing sites to e-commerce and custom portals.",
+      "features": [
+        "Marketing websites and landing pages",
+        "E-commerce, booking, and payment flows",
+        "CMS, headless, and custom web apps",
+        "Performance, SEO, and accessibility"
+      ],
+      "outcome": "A website that supports growth instead of holding it back, built to be fast and easy to maintain.",
+      "url": "https://www.aivized.com/services/web-development",
+      "related": []
+    },
+    {
+      "id": "desktop-software",
+      "num": "06",
+      "name": "Desktop Software Development",
+      "tagline": "Custom tools built around how your team works",
+      "description": "AIVized designs and develops desktop applications for Windows and macOS, including internal business tools, data-heavy workflows, reporting dashboards, and offline-capable software. Built to fit existing processes.",
+      "features": [
+        "Windows and macOS applications",
+        "Internal tools and operational software",
+        "Data processing, reporting, and exports",
+        "Updates, licensing, and ongoing support"
+      ],
+      "outcome": "Software that fits the operation exactly, reduces manual data work, and scales with the team.",
+      "url": "https://www.aivized.com/services/desktop-software-development",
+      "related": []
+    },
+    {
+      "id": "ugc-ai-videos",
+      "num": "07",
+      "name": "UGC AI Videos",
+      "tagline": "Creator-style clips that feel native and convert",
+      "description": "AIVized produces short-form, creator-style videos for ads, launches, and social feeds. The service handles hooks, scripts, shot lists, and edits, and delivers a steady stream of clips formatted for TikTok, Reels, and Shorts.",
+      "features": [
+        "Hook-first scripts and shot lists",
+        "Talking-head, demo, and product-in-hand scenes",
+        "Multiple variations per concept for testing",
+        "Brand-safe editing with your colours, fonts, and tone"
+      ],
+      "outcome": "A reliable flow of on-brand video ads to test and scale, without studio costs or slow creator briefs.",
+      "url": "https://www.aivized.com/services/ugc-ai-videos",
+      "related": []
+    }
+  ],
+  "process": [
+    {
+      "step": 1,
+      "name": "Discovery Call",
+      "text": "AIVized learns how the business works, where time is being lost, and what growth looks like."
+    },
+    {
+      "step": 2,
+      "name": "Strategy & Proposal",
+      "text": "The client receives a clear plan: recommended services, scope, timeline, and the outcomes to measure."
+    },
+    {
+      "step": 3,
+      "name": "Build & Launch",
+      "text": "Work is designed, built, and tested, then launched with the team fully briefed and supported."
+    },
+    {
+      "step": 4,
+      "name": "Measure & Improve",
+      "text": "Performance is tracked, issues are fixed, and the system is improved as the business changes."
+    }
+  ],
+  "why": [
+    "Strategy before build: AIVized starts with the commercial problem, not a predetermined tool.",
+    "Senior people on the work: clients work directly with the people designing and building their systems.",
+    "One connected roadmap: AI, automation, SEO, marketing, web, and software can be connected instead of bought as isolated services.",
+    "Clear scope and quote: every project starts with a written scope, timeline, and fixed quote.",
+    "Client ownership: websites, code, accounts, and data stay with the client.",
+    "Support after launch: optional ongoing monitoring, maintenance, and improvement."
+  ],
+  "pricing": {
+    "model": "AIVized does not publish fixed prices; pricing depends on scope. After discovery, clients receive a fixed written quote with no obligation. Monthly retainers are available for ongoing work and managed support.",
+    "timeline": "Smaller automation and landing-page projects can be live in a few weeks. A full website, AI system, or desktop application typically takes four to twelve weeks depending on scope and integrations. The timeline is agreed in writing before work starts.",
+    "chatbot": "Chatbot pricing depends on scope — including the channels you want covered (website, WhatsApp, or Instagram), the depth of custom training, and ongoing maintenance. AIVized provides a fixed written quote after discovery and offers optional managed support with monthly retainers."
+  },
+  "industries": [
+    {
+      "id": "restaurants",
+      "name": "Restaurants & Hospitality",
+      "summary": "AI systems, workflow automation, search visibility, marketing, websites, and custom software for restaurants, cafés, and hospitality businesses across the UAE.",
+      "url": "https://www.aivized.com/industries/restaurants"
+    },
+    {
+      "id": "real-estate",
+      "name": "Real Estate & Property",
+      "summary": "AI systems, lead automation, SEO & GEO, marketing, websites, and custom software for estate agents, developers, and property businesses across the UAE.",
+      "url": "https://www.aivized.com/industries/real-estate"
+    },
+    {
+      "id": "ecommerce",
+      "name": "E-Commerce & Retail",
+      "summary": "AI systems, support and order automations, SEO & GEO, performance marketing, e-commerce development, and custom software for online retailers across the UAE.",
+      "url": "https://www.aivized.com/industries/ecommerce"
+    },
+    {
+      "id": "healthcare",
+      "name": "Healthcare & Clinics",
+      "summary": "AI systems, patient enquiry automation, SEO & GEO, healthcare marketing, websites, and custom software for clinics and healthcare businesses across the UAE.",
+      "url": "https://www.aivized.com/industries/healthcare"
+    },
+    {
+      "id": "legal",
+      "name": "Legal & Law Firms",
+      "summary": "AI intake systems, workflow automations, SEO & GEO, legal marketing, websites, and custom software for law firms and legal practices across the UAE.",
+      "url": "https://www.aivized.com/industries/legal"
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness & Gyms",
+      "summary": "AI membership assistants, booking automations, SEO & GEO, fitness marketing, websites, and custom software for gyms, studios, and fitness businesses across the UAE.",
+      "url": "https://www.aivized.com/industries/fitness"
+    },
+    {
+      "id": "travel",
+      "name": "Travel & Tourism",
+      "summary": "AI travel assistants, booking automations, SEO & GEO, travel marketing, websites, and custom software for travel agencies and tour operators across the UAE.",
+      "url": "https://www.aivized.com/industries/travel"
+    }
+  ],
+  "cities": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah",
+    "Ajman",
+    "Ras Al Khaimah",
+    "Fujairah",
+    "Umm Al Quwain",
+    "Al Ain"
+  ],
+  "faqs": [
+    {
+      "id": "which-service-start",
+      "question": "Which service should I start with?",
+      "answer": "It depends on the bottleneck. If leads are the problem, SEO, marketing, and a better website usually come first. If the team is drowning in admin, AI and automation will have the biggest impact. A discovery call identifies the shortest path to a measurable result.",
+      "triggers": [
+        "\\b(which|what) service (should|do|would) (i|we|you) (start|choose|pick|begin)",
+        "\\bwhich service (is|fits|suits|is best)",
+        "\\bwhere (do|should|can) (i|we) start\\b",
+        "\\bhow (do|should) (i|we) (choose|pick) (a |the )?service",
+        "\\b(start|begin) with (which|what) service",
+        "\\bnot sure (which|what) service",
+        "\\bhelp me (choose|pick) (a |the )?service"
+      ]
+    },
+    {
+      "id": "small-or-large",
+      "question": "Do you work with small businesses or only large companies?",
+      "answer": "Both. AIVized works with small and medium-sized businesses as well as larger organisations with more complex requirements. Scope and delivery model are adapted to the size of the team and the problem being solved.",
+      "triggers": [
+        "\\bdo (you|aivized) (only )?(work|serve|help) (with )?(small|large|big|smes?|smbs?|startups?|enterprises?)\\b",
+        "\\b(is|are) (aivized|you) (only )?for (small|large|big|enterprises?)",
+        "\\bonly (work with |for )?(large|big|small) (companies|businesses|clients|enterprises?)",
+        "\\bdo (you|aivized) work with (smes?|smbs?|startups?|enterprises?)\\b"
+      ]
+    },
+    {
+      "id": "ownership",
+      "question": "Do we own the website, code, and data?",
+      "answer": "Yes. You own the accounts, data, and intellectual property created for you. Projects are set up so you are not locked in, and everything is documented for a clean handover if you ever want to take things in-house.",
+      "triggers": [
+        "\\b(own|owns|ownership|keep) (the |my |our )?(website|code|data|accounts?|ip|intellectual property|everything|source code)",
+        "\\b(who|do (i|we)) (own|owns|get) (the )?(website|code|data|accounts?)",
+        "\\b(lock|locked|lock in|lock-in) (me|us|my|our)",
+        "\\bintellectual property\\b",
+        "\\b(source code|my code|our code|website code)\\b.*\\b(own|mine|ours|keep)\\b"
+      ]
+    },
+    {
+      "id": "ongoing-support",
+      "question": "Do you provide ongoing support after launch?",
+      "answer": "Yes. AIVized offers managed partnerships that include monitoring, maintenance, updates, and continuous improvement. Support is optional, not a condition of working with you.",
+      "triggers": [
+        "\\b(ongoing|continued|post launch|after) (support|maintenance|partnership)",
+        "\\bsupport after (launch|delivery|go live|going live)",
+        "\\bdo (you|aivized) (provide|offer) (ongoing )?(support|maintenance|managed)",
+        "\\bwhat happens after (launch|the project|delivery|go live)",
+        "\\bmanaged (service|services|support|partnership|partnerships)\\b"
+      ]
+    },
+    {
+      "id": "existing-website-tools",
+      "question": "Can you work with our existing website and tools?",
+      "answer": "Usually, yes. AIVized regularly integrates with existing websites, CRMs, booking systems, and internal tools. If something is genuinely holding you back, we will tell you rather than forcing a rebuild you do not need.",
+      "triggers": [
+        "\\bexisting (website|site|tools?|software|system|systems|crm|booking|platform|stack)",
+        "\\bwork with (our|my|the) (existing|current|website|site|tools|systems|crm)",
+        "\\b(keep|use) (our|my) (existing|current) (website|site|tools|systems|crm)",
+        "\\bintegrate with (our|my) (website|existing|current|tools|crm|systems?)",
+        "\\b(our|my) (existing|current) (website|site|tools|system|crm)\\b",
+        "\\bcan (you|aivized) work with (our|my) (website|site|tools|systems?|crm)\\b"
+      ]
+    },
+    {
+      "id": "seo-vs-geo",
+      "question": "How is SEO and GEO different?",
+      "answer": "SEO focuses on ranking in traditional search results. GEO — Generative Engine Optimisation — focuses on being understood and cited by AI tools such as ChatGPT, Perplexity, and Google AI Overviews. AIVized combines both so your business is visible wherever customers are searching.",
+      "triggers": [
+        "\\bseo (vs|versus|or) geo\\b",
+        "\\bhow (is|are) seo (and|vs|versus|or) geo different\\b",
+        "\\bseo (and|or) geo (different|difference)\\b",
+        "\\bdifference between seo",
+        "\\bwhat is geo\\b",
+        "\\bwhats geo\\b",
+        "\\bwhat does geo mean\\b",
+        "\\bgeo (vs|versus|and) seo\\b",
+        "\\bgenerative engine optimi[sz]ation\\b"
+      ]
+    },
+    {
+      "id": "uae-businesses",
+      "question": "Do you work with UAE businesses?",
+      "answer": "AIVized serves businesses across the UAE — including Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Fujairah, Ras Al Khaimah, and Umm Al Quwain — with remote delivery. Calls are scheduled to suit your time zone, and all work is delivered in English.",
+      "triggers": [
+        "\\bdo (you|aivized) work with (uae|u a e|emirati|dubai|abu dhabi|sharjah|ajman|fujairah|al ain|ras al khaimah) (businesses|companies|clients)?",
+        "\\b(work|working) (with|in) (the )?(uae|dubai|abu dhabi|sharjah)\\b",
+        "\\bwhere (are|is) (you|aivized) (based|located|operating)\\b",
+        "\\bwhere (do|does) (you|aivized) (operate|work|serve)\\b",
+        "\\bwhich (countries|areas|regions|emirates) do (you|aivized) (serve|cover|work|support)",
+        "\\bdo (you|aivized) (serve|cover) (the )?(uae|emirates|gcc|middle east)\\b",
+        "\\bserve (businesses )?(in|across) (the )?(uae|dubai)\\b",
+        "\\bare (you|aivized) based in (the )?(uae|dubai)\\b"
+      ]
+    },
+    {
+      "id": "outside-uae",
+      "question": "Do you work with businesses outside the UAE?",
+      "answer": "AIVized's focus is UAE businesses, with remote delivery and calls scheduled to suit your time zone. If you're outside the UAE, email **info@aivized.com** and the team will let you know whether they can help.",
+      "triggers": [
+        "\\b(outside|beyond) (the )?(uae|emirates|dubai)\\b",
+        "\\binternational (clients|businesses|customers)\\b",
+        "\\bclients (outside|beyond|in other countries)\\b",
+        "\\b(work|working) (in|from|with) (the )?(uk|us|usa|united states|canada|australia|india|pakistan|saudi|qatar|kuwait|oman|bahrain|europe)\\b",
+        "\\b(clients|businesses) (in|from) (the )?(uk|us|usa|united states|canada|australia|india|pakistan|saudi|qatar|kuwait|oman|bahrain|europe)\\b",
+        "\\b(serve|work with) (international|global|worldwide) (clients|businesses|customers)\\b"
+      ]
+    },
+    {
+      "id": "about-founder",
+      "question": "Who is behind AIVized?",
+      "answer": "AIVized was founded in 2025 by **Zuhaib Ahmed**. The team helps UAE businesses design, build, and run the AI, automation, search, marketing, web, and software systems they depend on — combining strategy, delivery, and ongoing support in one accountable team.",
+      "triggers": [
+        "\\bwho (founded|started|owns|runs|is behind|created) (aivized|you)",
+        "\\bwho(s| is) (the )?(founder|owner|ceo) (of aivized)?\\b",
+        "\\b(founder|owner|ceo) of (aivized|your company)\\b",
+        "\\b(when|what year) (was|were) (aivized|you) (founded|started|established)",
+        "\\babout aivized\\b",
+        "\\btell me about (aivized|your company|your team|yourself)",
+        "\\b(who are|who is) (you|aivized)\\b",
+        "\\bwhat is aivized\\b",
+        "\\bhow (old|big) is aivized\\b",
+        "\\bzuhaib\\b"
+      ]
+    },
+    {
+      "id": "process",
+      "question": "What is your process? How do you work?",
+      "answer": "Every engagement follows four steps:\n• **Discovery Call** — we learn how your business works, where time is being lost, and what growth looks like.\n• **Strategy & Proposal** — you get a clear plan: recommended services, scope, timeline, and the outcomes to measure.\n• **Build & Launch** — we design, build, and test the solution, then launch with your team fully briefed and supported.\n• **Measure & Improve** — we track performance, fix issues, and improve the system as your business changes.\nEvery project starts with a written scope, timeline, and fixed quote.",
+      "triggers": [
+        "\\bhow (do|does) (you|aivized|it) work\\b",
+        "\\bwhat is (your|the) process\\b",
+        "\\byour process\\b",
+        "\\bhow does (your|the) process work\\b",
+        "\\bwhat happens (after|next|when i (book|contact|sign up))",
+        "\\bwhat are (the )?next steps\\b",
+        "\\bhow do (we|i) (get started|start|begin|proceed)\\b",
+        "\\bhow (can|do) (we|i) start\\b",
+        "\\bworking with (you|aivized) work\\b",
+        "\\bwhat is a discovery call\\b",
+        "\\bwhat happens (in|on|during) (a |the |your )?(discovery call|first call|consultation)\\b"
+      ]
+    },
+    {
+      "id": "why-aivized",
+      "question": "Why choose AIVized?",
+      "answer": "AIVized starts with the commercial problem, not a predetermined tool. You work directly with the senior people designing and building your systems, get one connected roadmap across AI, automation, SEO, marketing, web, and software, and every project begins with a written scope, timeline, and fixed quote. Your accounts, data, and code stay yours, with optional support after launch.",
+      "triggers": [
+        "\\bwhy (should (i|we) )?(choose|pick|hire|go with) (aivized|you)\\b",
+        "\\bwhy aivized\\b",
+        "\\bwhat makes (aivized|you) different\\b",
+        "\\b(what is|whats) (your|the) (advantage|differentiator|usp)\\b",
+        "\\bwhy (are|is) (you|aivized) (different|better)\\b",
+        "\\bwhat do you do differently\\b"
+      ]
+    },
+    {
+      "id": "contact-details",
+      "question": "How can I contact AIVized?",
+      "answer": "The best way to reach the team is by email at **info@aivized.com** or through the contact page at [aivized.com/contact](https://www.aivized.com/contact). Usual email reply time is within one business day. Calls are by appointment and scheduled to suit your time zone — you can book a free consultation right here in this chat.",
+      "triggers": [
+        "\\bhow (can|do) i (contact|reach|email|call) (you|aivized|the team)\\b",
+        "\\bwhat is (your|the) (email|phone|phone number|contact|contact details?|whatsapp number)\\b",
+        "\\b(contact|email|phone|phone number|whatsapp number|office address) (details?|info|number|address)\\b",
+        "\\b(whatsapp number|phone number|office address|email address)\\b",
+        "\\b(contact|reach) (you|aivized|the team)\\b",
+        "\\bwhat are (your|the) (hours|working hours|opening hours|business hours)\\b",
+        "\\bwhen (are|is) (you|the team|aivized) (open|available)\\b",
+        "\\bhow (quickly|fast|soon) (do|will) (you|aivized|the team) (reply|respond)\\b",
+        "\\breply time\\b",
+        "\\b(dubai|abu dhabi|sharjah) office\\b"
+      ]
+    },
+    {
+      "id": "whatsapp-instagram-bots",
+      "question": "Do you build WhatsApp or Instagram chatbots?",
+      "answer": "Yes — AIVized builds custom AI assistants and chatbots for customer-facing use (such as website, WhatsApp, and Instagram) and connects them to your CRM, APIs, and workflows. AIVized also publishes guides on WhatsApp and Instagram chatbots for UAE businesses. Pricing depends on the channels and scope — book a discovery call for a fixed quote.",
+      "triggers": [
+        "\\b(whatsapp|instagram|facebook messenger|messenger|tiktok|social media) (bot|bots|chatbot|chatbots|dm|dms|automation|automations|assistant)\\b",
+        "\\b(dm|dms) (automation|management|bot|bots)\\b",
+        "\\bdo (you|aivized) (build|make|create|offer) (whatsapp|instagram|social media|dm)\\b",
+        "\\bautomate (my |our )?(whatsapp|instagram|dms?|social media)\\b",
+        "\\bsocial media automation\\b"
+      ]
+    },
+    {
+      "id": "refund-policy",
+      "question": "What is your refund policy?",
+      "answer": "AIVized's refund policy explains refund eligibility, a 14-day money-back guarantee for first-time subscribers, subscription cancellation, and how to request a refund. You can read the full policy at [aivized.com/refund-policy](https://www.aivized.com/refund-policy), or email info@aivized.com with any questions.",
+      "triggers": [
+        "\\brefund(s| policy)?\\b",
+        "\\bmoney back\\b",
+        "\\b(cancel|cancellation) (policy|subscription|my subscription|plan)\\b",
+        "\\b14 day\\b.*\\b(guarantee|refund|money)\\b",
+        "\\b14 day money back\\b"
+      ]
+    },
+    {
+      "id": "data-privacy",
+      "question": "How is my data handled?",
+      "answer": "AIVized's privacy policy explains what personal data is collected, how it is used, and the rights you have. You can read it at [aivized.com/privacy-policy](https://www.aivized.com/privacy-policy). In this chat, the details you enter for a booking are used only to prepare and send your consultation request.",
+      "triggers": [
+        "\\bprivacy\\b",
+        "\\bdata (protection|security|safety|policy)\\b",
+        "\\bgdpr\\b",
+        "\\bpdpl\\b",
+        "\\b(is|are) (my|our) (data|information) (safe|secure|protected|confidential)\\b",
+        "\\bconfidential(ity)?\\b",
+        "\\bnda\\b",
+        "\\bterms (of service|and conditions)\\b",
+        "\\bprivacy policy\\b"
+      ]
+    },
+    {
+      "id": "case-studies",
+      "question": "Can I see examples of your work?",
+      "answer": "Yes — you can see illustrative examples of AIVized engagements on the [Case Studies](https://www.aivized.com/case-studies) page. They cover the business type, challenge, approach, deliverables, and services used; client names and specific results are withheld. If you'd like to talk through a situation similar to yours, book a free consultation.",
+      "triggers": [
+        "\\b(case studies|case study|examples?|portfolio|past (work|projects|clients)|previous (work|projects|clients)|sample work|success stories|testimonials?|references?)\\b",
+        "\\b(show|see|view) (me )?(your )?(work|projects|results|examples)\\b",
+        "\\bhave (you|aivized) (done|built|worked on|delivered) (this|something|similar|before)\\b",
+        "\\b(experience|track record) (in|with|for)\\b"
+      ]
+    },
+    {
+      "id": "measure-success",
+      "question": "How do you measure success?",
+      "answer": "The outcomes to measure are agreed before work starts as part of the proposal. After launch, performance is tracked and the system is improved as the business changes — and optional managed support includes monitoring, maintenance, and continuous improvement.",
+      "triggers": [
+        "\\bhow do (you|aivized) measure (success|results|roi|performance)\\b",
+        "\\b(guarantee|guaranteed) (results|roi|success|ranking|rankings)\\b",
+        "\\bdo (you|aivized) guarantee\\b",
+        "\\bwhat (roi|results) can (i|we) expect\\b",
+        "\\bhow (will|do) (you|we) (track|measure) (results|performance|success)\\b",
+        "\\bkpis?\\b"
+      ]
+    },
+    {
+      "id": "mobile-apps",
+      "question": "Do you develop mobile apps?",
+      "answer": "AIVized's services cover AI Systems, Automations, SEO & GEO, Digital Marketing, Web Development (including custom web apps), Desktop Software Development for Windows and macOS, and UGC AI Videos. Native mobile app development is not listed as a service — email info@aivized.com if you'd like to check whether your requirement can be covered.",
+      "triggers": [
+        "\\b(ios|android|iphone|mobile) apps?\\b",
+        "\\bapp store\\b",
+        "\\bplay store\\b",
+        "\\bmobile (application|development|app development)\\b",
+        "\\bnative app\\b"
+      ]
+    },
+    {
+      "id": "free-consultation",
+      "question": "Is the first consultation free?",
+      "answer": "Yes — every engagement starts with a free discovery call. We learn how your business works, where time or leads are being lost, and recommend the shortest path to a measurable result. You'll then receive a clear plan with scope, timeline, and a fixed written quote — no obligation.",
+      "triggers": [
+        "\\bis (the |a |your )?(first |initial )?(consultation|discovery call|call|intro call) free\\b",
+        "\\bfree (consultation|discovery call|intro call)\\b",
+        "\\bdo (you|aivized) (offer|provide|give) (a )?free (consultation|call|discovery)",
+        "\\bwhat does (the |a )?(consultation|discovery call) (cost|include)\\b"
+      ]
+    },
+    {
+      "id": "engagement-models",
+      "question": "Do you offer retainers or one-off projects?",
+      "answer": "Both. Clients can engage AIVized for a single project or as a long-term technology and growth partner. Every engagement starts with discovery and a written scope, timeline, and fixed quote. For ongoing work and managed support, monthly retainers are available.",
+      "triggers": [
+        "\\b(retainer|retainers|monthly plan|monthly plans|subscription|subscriptions|ongoing partnership)\\b",
+        "\\b(one off|one time|single) (project|engagement)\\b",
+        "\\bhow (do|does) (your )?(pricing|engagement|billing) (work|model)\\b",
+        "\\bpayment (terms|plan|plans|options)\\b",
+        "\\bdo (you|aivized) offer (retainers?|payment plans?|monthly (plans?|billing))\\b"
+      ]
+    },
+    {
+      "id": "services-list",
+      "question": "What services does AIVized provide?",
+      "answer": "AIVized provides seven connected services: **AI Systems**, **Automations**, **SEO & GEO**, **Digital Marketing**, **Web Development**, **Desktop Software Development**, and **UGC AI Videos**. You can start with one service or combine several into a single roadmap.",
+      "triggers": [],
+      "alias": true
+    },
+    {
+      "id": "timeline-and-pricing",
+      "question": "How much does it cost and how long does a project take?",
+      "answer": "Pricing depends on scope. After discovery, AIVized provides a fixed written quote with no obligation, and monthly retainers are available. Smaller automation and landing-page projects can be live in a few weeks; full websites, AI systems, and desktop applications typically take four to twelve weeks depending on scope and integrations.",
+      "triggers": [],
+      "alias": true
+    },
+    {
+      "id": "chatbot-cost",
+      "question": "How much does an AI chatbot cost in Dubai?",
+      "answer": "Chatbot pricing depends on scope — including the channels you want covered (website, WhatsApp, or Instagram), the depth of custom training, and ongoing maintenance. AIVized provides a fixed written quote after discovery and offers optional managed support with monthly retainers.",
+      "triggers": [],
+      "alias": true
+    }
+  ]
+}

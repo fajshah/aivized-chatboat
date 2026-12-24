@@ -1,0 +1,9 @@
+{
+  "name": "aivized-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Embeddable AI assistant and appointment booking widget for aivized.com",
+  "scripts": {
+    "test": "node --test tests/engine.test.js tests/backend-routes.test.js"
+  }
+}

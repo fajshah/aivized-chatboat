@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live Preview — AIVized AI Assistant</title>
+  <meta name="description" content="Interactive preview of the AIVized AI Assistant: answers visitor questions about AIVized services and books free consultations.">
+  <meta name="theme-color" content="#BC542F">
+  <link rel="icon" type="image/png" href="assets/aivized-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --terracotta: #BC542F;
+      --terracotta-dark: #9C4122;
+      --terracotta-soft: #FBF0EA;
+      --green: #2F6B4F;
+      --ink: #181D25;
+      --muted: #5C6673;
+      --surface: #FAF8F3;
+      --surface-2: #F3EEE6;
+      --border: #E8E1D7;
+      --white: #FFFFFF;
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(60% 48% at 88% 8%, rgba(188, 84, 47, .12) 0%, rgba(188, 84, 47, 0) 68%),
+        radial-gradient(44% 38% at 4% 38%, rgba(47, 107, 79, .09) 0%, rgba(47, 107, 79, 0) 70%),
+        var(--surface);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 22px;
+      padding: 16px 40px;
+      background: rgba(250, 248, 243, .88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-logo img { display: block; height: 42px; width: auto; }
+    .topbar-links { display: flex; align-items: center; gap: 10px; }
+    .topbar-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      transition: all .18s ease;
+    }
+    .topbar-link:hover { border-color: var(--terracotta); color: var(--terracotta-dark); background: var(--terracotta-soft); }
+    .topbar-link.primary { background: var(--ink); border-color: var(--ink); color: #fff; }
+    .topbar-link.primary:hover { background: var(--terracotta); border-color: var(--terracotta); color: #fff; }
+
+    .hero {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 76px 40px 46px;
+      min-height: 460px;
+    }
+    .hero-copy { max-width: 680px; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 22px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--border);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+      color: var(--terracotta-dark);
+      box-shadow: 0 8px 22px -16px rgba(24, 29, 37, .45);
+    }
+    .pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 4px rgba(47, 107, 79, .15);
+      animation: pulse 2.2s ease-out infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(47, 107, 79, .32); }
+      70%, 100% { box-shadow: 0 0 0 9px rgba(47, 107, 79, 0); }
+    }
+    h1 {
+      margin: 0 0 20px;
+      font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+      font-weight: 600;
+      font-size: clamp(38px, 5vw, 62px);
+      line-height: 1.03;
+      letter-spacing: -.025em;
+      color: var(--ink);
+    }
+    h1 em { font-style: italic; color: var(--terracotta); }
+    .lede {
+      margin: 0 0 30px;
+      max-width: 560px;
+      font-size: 16.5px;
+      line-height: 1.7;
+      color: #3B4450;
+    }
+    .try-list { display: flex; flex-wrap: wrap; gap: 9px; margin: 0 0 26px; max-width: 600px; }
+    .try-label { width: 100%; margin-bottom: 2px; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+    .try-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 8px 18px -14px rgba(24, 29, 37, .45);
+      transition: all .18s ease;
+    }
+    .try-btn:hover { border-color: var(--terracotta); color: var(--terracotta-dark); background: var(--terracotta-soft); transform: translateY(-1px); }
+    .try-btn.book { background: var(--terracotta); border-color: var(--terracotta); color: #fff; box-shadow: 0 12px 24px -14px rgba(188, 84, 47, .85); }
+    .try-btn.book:hover { background: var(--terracotta-dark); border-color: var(--terracotta-dark); color: #fff; }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      border: 0;
+      background: var(--ink);
+      color: #fff;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 14px 28px -16px rgba(24, 29, 37, .8);
+      transition: all .18s ease;
+    }
+    .cta:hover { background: var(--terracotta); transform: translateY(-1px); }
+    .cta-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, .7);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: all .18s ease;
+    }
+    .cta-ghost:hover { border-color: var(--terracotta); color: var(--terracotta-dark); background: #fff; }
+
+    .section { max-width: 1200px; margin: 0 auto; padding: 34px 40px 10px; }
+    .section-head { max-width: 640px; margin-bottom: 26px; }
+    .section-kicker { margin: 0 0 9px; font-size: 11px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; color: var(--terracotta); }
+    .section-title { margin: 0 0 10px; font-family: 'Fraunces', Georgia, serif; font-size: clamp(26px, 3vw, 36px); font-weight: 600; line-height: 1.15; letter-spacing: -.015em; }
+    .section-sub { margin: 0; font-size: 15px; line-height: 1.65; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .feature {
+      padding: 22px 20px 20px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 18px 38px -30px rgba(24, 29, 37, .35);
+    }
+    .feature-num { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; margin-bottom: 13px; border-radius: 10px; background: var(--terracotta-soft); color: var(--terracotta-dark); font-family: 'Fraunces', Georgia, serif; font-size: 15px; font-weight: 600; }
+    .feature h3 { margin: 0 0 7px; font-family: 'Fraunces', Georgia, serif; font-size: 19px; font-weight: 600; letter-spacing: -.01em; }
+    .feature p { margin: 0; font-size: 13.5px; line-height: 1.62; color: #3B4450; }
+
+    .embed { margin-top: 34px; padding: 28px; background: #fff; border: 1px solid var(--border); border-radius: 22px; box-shadow: 0 24px 50px -36px rgba(24, 29, 37, .4); }
+    .embed-grid { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; }
+    .embed h2 { margin: 0 0 10px; font-family: 'Fraunces', Georgia, serif; font-size: 27px; font-weight: 600; line-height: 1.16; }
+    .embed p { margin: 0 0 10px; font-size: 14px; line-height: 1.65; color: #3B4450; }
+    .embed ol { margin: 14px 0 0; padding-left: 20px; display: grid; gap: 7px; font-size: 13.5px; line-height: 1.55; color: #3B4450; }
+    pre {
+      margin: 0;
+      padding: 18px 18px;
+      overflow-x: auto;
+      border-radius: 16px;
+      background: #181D25;
+      color: #F4EFE8;
+      font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+      font-size: 12.5px;
+      line-height: 1.65;
+      tab-size: 2;
+    }
+    pre .c { color: #A9B2BE; }
+    pre .t { color: #F0B49C; }
+    pre .s { color: #B8DCC6; }
+
+    .demo-note { margin: 18px 0 0; padding: 13px 16px; border-radius: 14px; background: var(--surface-2); border: 1px solid var(--border); font-size: 12.5px; line-height: 1.55; color: #3B4450; }
+    .demo-note strong { color: var(--ink); }
+    .demo-event { margin-top: 12px; padding: 12px 15px; border-radius: 14px; border: 1px dashed rgba(47, 107, 79, .45); background: rgba(47, 107, 79, .07); font-size: 12.5px; line-height: 1.55; color: #234F3B; }
+    .demo-event[hidden] { display: none; }
+
+    footer { max-width: 1200px; margin: 34px auto 0; padding: 24px 40px 34px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); }
+    footer a { font-weight: 700; color: var(--terracotta-dark); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    /* On medium desktop widths, reserve the right side for the open chat panel. */
+    @media (min-width: 861px) and (max-width: 1179px) {
+      body { padding-right: 424px; }
+      .hero { padding-top: 52px; min-height: 0; }
+    }
+    /* On wide screens, keep section content clear of the open chat panel. */
+    @media (min-width: 1180px) {
+      .section { padding-right: 462px; }
+      footer { padding-right: 462px; }
+    }
+    @media (max-width: 1179px) {
+      .topbar-link.hide-md { display: none; }
+      .cards { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 680px) {
+      .cards { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .topbar { padding: 12px 18px; }
+      .topbar-logo img { height: 34px; }
+      .topbar-link { padding: 9px 12px; font-size: 12px; }
+      .topbar-link.hide-sm { display: none; }
+      .hero { padding: 40px 20px 26px; min-height: 0; }
+      .lede { font-size: 15px; }
+      .section { padding: 26px 20px 6px; }
+      .cards { grid-template-columns: 1fr; }
+      .embed { padding: 22px 18px; }
+      footer { padding: 20px 20px 28px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="topbar-logo" href="https://www.aivized.com" target="_blank" rel="noopener noreferrer" aria-label="AIVized website">
+      <img src="assets/aivized-logo.png" alt="AIVized">
+    </a>
+    <nav class="topbar-links" aria-label="Preview links">
+      <a class="topbar-link hide-sm hide-md" href="#how-it-works">What it does</a>
+      <a class="topbar-link hide-sm hide-md" href="#embed">Embed on your site</a>
+      <a class="topbar-link primary" href="https://www.aivized.com/contact" target="_blank" rel="noopener noreferrer">aivized.com ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Live preview · AI Assistant for aivized.com</p>
+        <h1>Ask anything.<br>Book a call <em>in chat.</em></h1>
+        <p class="lede">
+          This is the AIVized AI Assistant running on a real knowledge base of AIVized's services, process, pricing approach, and FAQs. It answers visitor questions instantly and books free consultations — try it with the buttons below or type your own question.
+        </p>
+        <div class="try-list" aria-label="Sample questions">
+          <span class="try-label">Try a question</span>
+          <button class="try-btn" type="button" data-ask="What services do you offer?">What services do you offer?</button>
+          <button class="try-btn" type="button" data-ask="How much does an AI chatbot cost?">How much does a chatbot cost?</button>
+          <button class="try-btn" type="button" data-ask="Tell me about SEO and GEO">SEO &amp; GEO</button>
+          <button class="try-btn" type="button" data-ask="Do you work with restaurants in Dubai?">Work with restaurants?</button>
+          <button class="try-btn" type="button" data-ask="What is your process?">What's your process?</button>
+          <button class="try-btn book" type="button" data-ask="I want to book a free consultation">Book a free consultation</button>
+        </div>
+        <div class="hero-actions">
+          <button class="cta" type="button" data-focus-chat>Open the chat <span aria-hidden="true">→</span></button>
+          <a class="cta-ghost" href="#embed">See embed code</a>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="section-head">
+        <p class="section-kicker">What you're looking at</p>
+        <h2 class="section-title">A conversion tool, not just a chat bubble.</h2>
+        <p class="section-sub">Everything below runs from one self-contained script — the assistant is open on the right side of this page right now.</p>
+      </div>
+      <div class="cards">
+        <article class="feature">
+          <span class="feature-num">01</span>
+          <h3>Answers from AIVized's real content</h3>
+          <p>Built-in retrieval and intent matching cover services, features, outcomes, the four-step process, pricing approach, timelines, ownership, policies, industries, and FAQs — with honest fallbacks when something isn't confirmed.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-num">02</span>
+          <h3>Books consultations end to end</h3>
+          <p>A guided conversation captures the service, name, email, company, preferred weekday date, an on-the-hour time slot between 9:00 AM and 6:00 PM with time zone, and optional notes. Visitors can cancel at any step, download a calendar invite, and confirm in one step.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-num">03</span>
+          <h3>Ready for the live site</h3>
+          <p>One JavaScript file, Shadow DOM CSS isolation, AIVized brand styling, mobile full-screen layout, keyboard and screen-reader support, and optional endpoints for LLM answers and booking delivery.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="embed">
+      <div class="embed">
+        <div class="embed-grid">
+          <div>
+            <p class="section-kicker">Go live</p>
+            <h2>Embed it on aivized.com in two lines.</h2>
+            <p>Upload <strong>aivized-chatbot.js</strong> and the two logo files to your site, then add this snippet before <code>&lt;/body&gt;</code> on every page.</p>
+            <ol>
+              <li>Paste your booking endpoint and/or chat endpoint in <code>AIVizedChatConfig</code> (optional — the assistant still works without them).</li>
+              <li>The launcher and chat panel appear automatically; no other markup is needed.</li>
+              <li>See <code>README.md</code> for the config reference, knowledge-base format, and backend example.</li>
+            </ol>
+          </div>
+<pre><code><span class="c">&lt;!-- AIVized AI Assistant --&gt;</span>
+&lt;script&gt;
+  window.<span class="t">AIVizedChatConfig</span> = {
+    logoUrl: <span class="s">"/assets/aivized-icon.png"</span>,
+    bookingEndpoint: <span class="s">"/api/book"</span>,   <span class="c">// optional</span>
+    apiEndpoint: <span class="s">"/api/chat"</span>,        <span class="c">// optional LLM answers</span>
+    autoOpen: <span class="s">false</span>
+  };
+&lt;/script&gt;
+&lt;script src=<span class="s">"/aivized-chatbot.js"</span> defer&gt;&lt;/script&gt;</code></pre>
+        </div>
+      </div>
+
+      <p class="demo-note"><strong>Demo mode right now:</strong> this preview has no booking endpoint or LLM endpoint configured. Answers come from the built-in AIVized knowledge base, and a completed booking request is saved in this browser, offered as a ready-to-send email to info@aivized.com, and downloadable as a tentative <code>.ics</code> invite. Booking delivery goes live as soon as <code>bookingEndpoint</code> is set (see the included Next.js example).</p>
+      <div class="demo-event" id="demo-event" role="status" hidden></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Preview build v1.0.0 · AIVized AI Assistant for aivized.com</span>
+    <span><a href="https://www.aivized.com" target="_blank" rel="noopener noreferrer">aivized.com</a> · <a href="README.md">README.md</a></span>
+  </footer>
+
+  <!-- 1) Optional settings. Remove or deploy without this file to use defaults. -->
+  <script>
+    window.AIVizedChatConfig = {
+      logoUrl: "assets/aivized-icon.png",
+      autoOpen: true,
+      openDelayMs: 500,
+      teaser: false,
+      // bookingEndpoint: "/api/book", // paste your booking API URL to deliver requests
+      // apiEndpoint: "/api/chat",     // optional LLM answers; local knowledge base is the fallback
+      // bookingUrl: "",               // optional Calendly / Cal.com link
+      onBooking: function (payload, result) {
+        var box = document.getElementById("demo-event");
+        if (!box) return;
+        var mode = result.status === "sent"
+          ? "Sent to the booking endpoint."
+          : result.status === "error"
+          ? "The booking endpoint could not be reached — the request is saved locally."
+          : "No booking endpoint is configured in this preview, so the request was saved locally (demo mode).";
+        box.textContent = "Booking request " + payload.reference + " for " + payload.name + " (" + payload.service + ") — " + mode;
+        box.hidden = false;
+      }
+    };
+  </script>
+
+  <!-- 2) The chatbot: single self-contained script. -->
+  <script src="aivized-chatbot.js" defer></script>
+
+  <!-- 3) Demo-page controls that drive the chatbot through its public API. -->
+  <script>
+    (function () {
+      function withChat(fn) {
+        var tries = 0;
+        (function waitForChat() {
+          if (window.AIVizedChat && window.AIVizedChat.open) {
+            fn(window.AIVizedChat);
+            return;
+          }
+          if (tries++ < 80) setTimeout(waitForChat, 50);
+        })();
+      }
+
+      document.addEventListener("click", function (event) {
+        var askBtn = event.target.closest("[data-ask]");
+        if (askBtn) {
+          var question = askBtn.getAttribute("data-ask");
+          withChat(function (chat) {
+            chat.ask(question);
+          });
+          return;
+        }
+        var openBtn = event.target.closest("[data-focus-chat]");
+        if (openBtn) {
+          withChat(function (chat) {
+            if (chat.isOpen()) chat.close();
+            chat.open();
+          });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
